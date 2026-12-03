@@ -1,0 +1,6 @@
+{
+  "name": "Naba Patch Engine",
+  "description": "Advanced Android APK analyzer, patch engine, customization studio, Play Billing test lab, and NABA STORE app hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
